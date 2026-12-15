@@ -81,7 +81,7 @@ a {
 a:hover { color: var(--accent-ink); text-decoration-color: currentColor; }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--accent-ink);   /* --accent is too light for 3:1 on --bg */
   outline-offset: 2px;
 }
 
@@ -285,33 +285,31 @@ main { flex: 1; padding-block: 0 4rem; }
   gap: 0.2rem 1.5rem;
 }
 .skills > div + div { margin-top: 1rem; }
-.skills dt { font-weight: 600; }
-.skills dd { margin: 0; color: var(--muted); }
+.skills dt { grid-column: 1; font-weight: 600; }
+.skills dd { grid-column: 2; margin: 0; color: var(--muted); }
 
 /* ---------- About page: two-column layout ----------
-   Phones and narrow windows: one column, in reading order
-   (Education, Experience, Research, Certifications, Skills, Hobbies).
-   Wide screens and print: a sidebar on the left (Education, Skills, Hobbies)
-   beside the main column (Experience, Research, Certifications). */
+   The HTML is in reading order: Education (.cv-side-top), Experience,
+   Research, Certifications (.cv-main), Skills, Hobbies (.cv-side-bottom).
+   Phones and narrow windows show it as one column in that order.
+   Wide screens and print put both .cv-side blocks in a left sidebar and
+   .cv-main beside them, so screen and screen-reader order stay close. */
 
-.cv-body { display: flex; flex-direction: column; }
-.cv-main, .cv-side { display: contents; }
-#education      { order: 1; }
-#experience     { order: 2; }
-#research       { order: 3; }
-#certifications { order: 4; }
-#skills         { order: 5; }
-#hobbies        { order: 6; }
+/* The About page uses the header's width at every size, so the name in the
+   header and the content below share one left edge. */
+.page-cv .wrap { max-width: var(--measure-wide); }
 
-@media (min-width: 960px) {
-  .page-cv .wrap { max-width: var(--measure-wide); }
+@media (min-width: 960px), print {
   .cv-body {
     display: grid;
     grid-template-columns: 18rem minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
     gap: 0 4rem;
     align-items: start;
   }
-  .cv-main, .cv-side { display: block; }
+  .cv-side-top    { grid-column: 1; grid-row: 1; }
+  .cv-main        { grid-column: 2; grid-row: 1 / span 2; }
+  .cv-side-bottom { grid-column: 1; grid-row: 2; }
 }
 
 /* Sidebar (wide screens and print): stacked, smaller blocks */
@@ -320,6 +318,8 @@ main { flex: 1; padding-block: 0 4rem; }
   .cv-side .entry .meta { white-space: normal; }
   .cv-side .entry p:not(.org) { color: var(--muted); font-size: 0.95rem; }
   .cv-side .skills > div { grid-template-columns: 1fr; gap: 0.1rem; }
+  .cv-side .skills dt,
+  .cv-side .skills dd { grid-column: 1; }
   .cv-side .skills dt,
   .cv-side .skills dd { font-size: 0.95rem; }
 }
@@ -444,8 +444,10 @@ main { flex: 1; padding-block: 0 4rem; }
   }
   .avatar { width: 80px; }
   .avatar-initials { font-size: 1.5rem; }
+  .entry-head { flex-direction: column; gap: 0; }   /* every date under its title */
   .entry .meta { white-space: normal; }
   .skills > div { grid-template-columns: 1fr; gap: 0.1rem; }
+  .skills dt, .skills dd { grid-column: 1; }
   .prose { font-size: 1.08rem; }
 }
 
@@ -477,13 +479,7 @@ main { flex: 1; padding-block: 0 4rem; }
   .contact { margin-top: 0.2rem; }
   .summary { margin-top: 0.8rem; font-size: 1.05rem; line-height: 1.45; }
 
-  .cv-body {
-    display: grid;
-    grid-template-columns: 37% minmax(0, 1fr);
-    gap: 0 1.6rem;
-    align-items: start;
-  }
-  .cv-main, .cv-side { display: block; }
+  .cv-body { grid-template-columns: 32% minmax(0, 1fr); gap: 0 1.4rem; }
 
   .cv-section { margin-top: 0.9rem; }
   .cv-section > h2 { margin-bottom: 0.55rem; font-size: 0.8rem; color: #000; break-after: avoid; }
@@ -491,6 +487,7 @@ main { flex: 1; padding-block: 0 4rem; }
   .entry + .entry { margin-top: 0.75rem; }
   .entries-compact .entry + .entry { margin-top: 0.45rem; }
   .entry h3 { font-size: 1.05rem; }
+  .entry-head { gap: 0 0.8rem; }
   .entry .org { margin-top: 0; }
   .entry p:not(.org) { margin-top: 0.15rem; }
   .skills > div + div { margin-top: 0.5rem; }

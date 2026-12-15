@@ -12,6 +12,8 @@ blog/index.html        list of posts
 blog/*.html            one file per post
 blog/feed.xml          RSS feed
 blog/_template.html    starting point for a new post (not published)
+robots.txt             lets search engines crawl everything, points to the sitemap
+sitemap.xml            list of public pages for search engines
 style.css              all styling, incl. light/dark palette
 assets/icon.svg        favicon
 ```
@@ -43,6 +45,7 @@ keep body text at 9 pt or larger.
 2. Fill in the title, summary, date, page URL and content.
 3. Add a new `<li>` at the top of the list in `blog/index.html`.
 4. Add a new `<item>` at the top of `blog/feed.xml`.
+5. Add a new `<url>` for the post to `sitemap.xml`.
 
 ## Colors
 
