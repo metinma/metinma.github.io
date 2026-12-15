@@ -218,6 +218,7 @@ def page(cv, lang):
   {jsonld}
   </script>
   <link rel="icon" type="image/svg+xml" href="{up}assets/icon.svg">
+  <link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
   <link rel="stylesheet" href="{up}style.css">
   <script src="{up}assets/theme.js" defer></script>
 </head>

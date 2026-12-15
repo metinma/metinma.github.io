@@ -10,7 +10,8 @@ build.py               builds the site from cv.yml into _site/
 .github/workflows/     runs build.py on GitHub and publishes _site/
 style.css              all styling, incl. light/dark palette and print layout
 assets/theme.js        light/dark toggle
-assets/                photos, favicon
+assets/                photos; icon.svg (favicon) and apple-touch-icon.png
+                       (phone home screen): "MM" in Inter Bold, drawn as shapes
 404.html               shown by GitHub Pages for any missing page
 robots.txt             lets search engines crawl everything, points to the sitemap
 sitemap.xml            list of public pages for search engines
