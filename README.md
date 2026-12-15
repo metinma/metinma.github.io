@@ -18,17 +18,10 @@ style.css              all styling, incl. light/dark palette
 assets/icon.svg        favicon
 ```
 
-## Placeholders still to fill in
-
-Elements with `class="todo"` in `index.html` still hold placeholder text. The
-class has no visual effect; it only marks what is left. Replace the text with
-your information, then remove the `todo` class. Search the file for `todo`.
-They are: photo, B.Sc. dates and languages.
-
 ## PDF version of the CV
 
 `cv.pdf` is printed from `index.html` using the page's print styles, which hide
-the menu, logo, download link and footer and lay the CV out on one A4 page.
+the menu, download link and footer and lay the CV out on one A4 page.
 Whenever the About page changes, regenerate it from the repository root:
 
 ```bash
