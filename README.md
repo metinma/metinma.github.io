@@ -17,7 +17,7 @@ assets/icon.svg        favicon
 ## PDF version of the CV
 
 `cv.pdf` is printed from `index.html` using the page's print styles, which hide
-the header, download link and footer and lay the CV out on one A4 page.
+the download link and footer and lay the CV out on one A4 page.
 Whenever the About page changes, regenerate it from the repository root:
 
 ```bash

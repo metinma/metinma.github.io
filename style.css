@@ -109,28 +109,7 @@ a:hover { color: var(--accent-ink); text-decoration-color: currentColor; }
 
 main { flex: 1; padding-block: 0 4rem; }
 
-/* Header and footer keep the same width on every page. */
-.site-header .wrap,
 .site-footer .wrap { max-width: var(--measure-wide); }
-
-/* ---------- Site header ---------- */
-
-.site-header { border-bottom: 1px solid var(--line); }
-
-.site-header .wrap {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 3.75rem;
-}
-
-.brand {
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  text-decoration: none;
-}
-.brand:hover { color: var(--ink); }
 
 /* ---------- Footer ---------- */
 
@@ -194,7 +173,7 @@ main { flex: 1; padding-block: 0 4rem; }
 }
 .icon-link:hover { color: var(--accent-ink); }
 .icon { width: 1.25em; height: 1.25em; flex-shrink: 0; }
-.icon-link-inline { vertical-align: -0.2em; margin-left: 0.3em; }
+.icon-link-inline { vertical-align: -0.2em; }   /* the &nbsp; before it is the gap */
 .icon-link-inline .icon { width: 1.1em; height: 1.1em; }
 .icon-link-inline .link-text { font-weight: 400; }
 .nowrap { white-space: nowrap; }   /* keeps an inline icon on the line of the word before it */
@@ -206,6 +185,7 @@ main { flex: 1; padding-block: 0 4rem; }
   white-space: nowrap;
 }
 .contact { align-items: center; }
+.contact .icon-link { padding: 0.2rem; margin: -0.2rem; }   /* larger tap area, same look */
 
 .summary {
   margin-top: 2rem;
@@ -285,8 +265,7 @@ main { flex: 1; padding-block: 0 4rem; }
    Wide screens and print put both .cv-side blocks in a left sidebar and
    .cv-main beside them, so screen and screen-reader order stay close. */
 
-/* The About page uses the header's width at every size, so the name in the
-   header and the content below share one left edge. */
+/* The About page uses the footer's width at every size, so they share one left edge. */
 .page-cv .wrap { max-width: var(--measure-wide); }
 
 @media (min-width: 960px), print {
@@ -361,7 +340,7 @@ main { flex: 1; padding-block: 0 4rem; }
   }
   html { font-size: 9.2pt; }
   body { font-size: 1rem; line-height: 1.33; min-height: 0; display: block; }
-  .site-header, .site-footer, .skip-link, .no-print { display: none; }
+  .site-footer, .skip-link, .no-print { display: none; }
   .avatar { width: 21mm; border-color: var(--line); }
   .wrap, .page-cv .wrap { max-width: none; padding: 0; }
   main { padding: 0; }
