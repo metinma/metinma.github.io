@@ -1,0 +1,168 @@
+# ==========================================================================
+#  The CV: the one file to edit.
+#
+#  Both pages (English at /, Turkish at /tr/) and both PDFs (cv.pdf and
+#  tr/cv.pdf) are built from this file by build.py. On GitHub this happens
+#  automatically on every push to main; you don't edit any HTML.
+#
+#  How to write it:
+#  - A text that differs by language has an `en:` and a `tr:` line.
+#    A text that is the same in both (names, dates, places) is written once.
+#  - <strong>…</strong> makes bold text. A plain & is fine.
+#  - Dates use MM/YYYY. "present" / "expected" words go in `date_note`.
+#  - Keep the indentation (two spaces per level).
+# ==========================================================================
+
+name: Mehmet Ali Metin
+email: contact@mehmetalimetin.com
+linkedin: https://www.linkedin.com/in/metinma/
+website: https://mehmetalimetin.com/
+
+role:
+  en: M.Sc. Student · Petroleum and Natural Gas Engineering · METU · Ankara, Türkiye
+  tr: Yüksek Lisans Öğrencisi · Petrol ve Doğal Gaz Mühendisliği · ODTÜ · Ankara, Türkiye
+
+summary:
+  en: Petroleum engineer focused on reservoir engineering. Researching underground hydrogen storage with geochemical modeling and machine learning at METU, with field internships at TPAO and TP-OTC. Open to reservoir engineering roles.
+  tr: Rezervuar mühendisliğine odaklanan petrol mühendisi. ODTÜ'de jeokimyasal modelleme ve makine öğrenmesiyle yeraltı hidrojen depolama üzerine araştırma yapıyor; TPAO ve TP-OTC'de saha stajları yaptı. Rezervuar mühendisliği pozisyonlarına açık.
+
+# Search engines and link previews
+description:
+  en: Mehmet Ali Metin is a petroleum engineer and M.Sc. student at METU in Ankara, researching underground hydrogen storage with geochemical modeling and machine learning. CV, experience and contact.
+  tr: Mehmet Ali Metin, Ankara'da ODTÜ'de yüksek lisans yapan, jeokimyasal modelleme ve makine öğrenmesiyle yeraltı hidrojen depolama üzerine çalışan bir petrol mühendisi. Özgeçmiş, deneyim ve iletişim.
+share_description:
+  en: Petroleum engineer and M.Sc. student at METU, researching underground hydrogen storage. CV and contact.
+  tr: ODTÜ'de yüksek lisans öğrencisi, yeraltı hidrojen depolama üzerine çalışan petrol mühendisi. Özgeçmiş ve iletişim.
+job_title:
+  en: M.Sc. Student, Petroleum and Natural Gas Engineering
+  tr: Yüksek Lisans Öğrencisi, Petrol ve Doğal Gaz Mühendisliği
+knows_about: [Reservoir engineering, Underground hydrogen storage, Reservoir simulation, History matching, Well testing, Geochemical modeling, PHREEQC, Machine learning]
+
+education:
+  - title:
+      en: M.Sc. in Petroleum and Natural Gas Engineering
+      tr: Petrol ve Doğal Gaz Mühendisliği Yüksek Lisans
+    date: 09/2026 – 06/2028
+    date_note: { en: expected, tr: tahmini }
+    org: { en: "METU · Ankara, Türkiye", tr: "ODTÜ · Ankara, Türkiye" }
+    text:
+      en: "Thesis on underground hydrogen storage: building a 1D PHREEQC model of hydrogen–brine–mineral reactions and training a physics-informed neural network on its results for fast screening of storage scenarios."
+      tr: "Yeraltı hidrojen depolama üzerine tez: hidrojen–tuzlu su–mineral reaksiyonlarının 1B PHREEQC modelini kurmak ve depolama senaryolarını hızlıca taramak için bu modelin sonuçlarıyla fizik bilgili bir sinir ağı eğitmek."
+
+  - title:
+      en: B.Sc. in Petroleum and Natural Gas Engineering
+      tr: Petrol ve Doğal Gaz Mühendisliği Lisans
+    date: 09/2019 – 06/2026
+    org: { en: "METU · Ankara, Türkiye", tr: "ODTÜ · Ankara, Türkiye" }
+    text:
+      en: Coursework in drilling, production, reservoir and natural gas engineering, well logging, petroleum geology and economics, with two summer internships and a final design project.
+      tr: Sondaj, üretim, rezervuar ve doğal gaz mühendisliği, kuyu logları, petrol jeolojisi ve ekonomisi dersleri; iki yaz stajı ve bir bitirme tasarım projesi.
+
+experience:
+  - title:
+      en: Directional Drilling and Measurement Intern
+      tr: Yönlü Sondaj ve Ölçüm Stajyeri
+    date: 07/2025 – 08/2025
+    org: TP-OTC · Shorebase Logistics Center · Filyos, Zonguldak
+    bullets:
+      - en: Took part in function tests of MWD and LWD tools in the directional drilling and measurement (DNM) department.
+        tr: Yönlü sondaj ve ölçüm (DNM) departmanında MWD ve LWD araçlarının fonksiyon testlerine katıldım.
+      - en: Worked on directional drilling tools, BHA design and the drilling program.
+        tr: Yönlü sondaj araçları, BHA tasarımı ve sondaj programı üzerinde çalıştım.
+      - en: Joined drilling fluid tests (mud weight, viscosity, filtration loss) and warehouse inventory counts.
+        tr: Sondaj sıvısı testlerine (çamur ağırlığı, viskozite, filtrasyon kaybı) ve depo envanter sayımlarına katıldım.
+
+  - title:
+      en: Production Department Intern
+      tr: Üretim Departmanı Stajyeri
+    date: 07/2024
+    org: TPAO · Trakya Bölge Müdürlüğü · Lüleburgaz, Kırklareli
+    bullets:
+      - en: Worked with the process and reservoir teams on routine well checks and maintenance in the Hamitabat, Osmancık and Vakıflar fields.
+        tr: Hamitabat, Osmancık ve Vakıflar sahalarında proses ve rezervuar ekipleriyle rutin kuyu kontrolleri ve bakımlarında çalıştım.
+      - en: Took pressure and tank level readings in the field to verify SCADA data.
+        tr: SCADA verilerini doğrulamak için sahada basınç ve tank seviyesi okumaları yaptım.
+      - en: Joined TPIC's workover and perforation operations, and observed echometer fluid level surveys, cleanup flows and tubing tests.
+        tr: TPIC'in workover ve perforasyon operasyonlarına katıldım; ekometre ile sıvı seviyesi ölçümlerini, temizleme akışlarını ve tubing testlerini gözlemledim.
+      - en: Helped collect formation water, glycol, gas and oil samples.
+        tr: Formasyon suyu, glikol, gaz ve petrol numunelerinin toplanmasına yardımcı oldum.
+
+research:
+  - title:
+      en: Underground Hydrogen Storage (UHS) Researcher
+      tr: Yeraltı Hidrojen Depolama (UHS) Araştırmacısı
+    date: 11/2025 – 11/2027
+    org: { en: "METU · Ankara, Türkiye", tr: "ODTÜ · Ankara, Türkiye" }
+    text:
+      en: I work as a researcher in the METU Department of Petroleum and Natural Gas Engineering on a project that uses artificial neural networks to discover the geochemical reactions that take place in the reservoir during underground hydrogen storage. I generate synthetic data from PHREEQC models and help assemble and disassemble the laboratory experiment setup.
+      tr: ODTÜ Petrol ve Doğal Gaz Mühendisliği Bölümü'nde, yeraltı hidrojen depolama sırasında rezervuarda gerçekleşen jeokimyasal reaksiyonları yapay sinir ağlarıyla ortaya çıkarmayı amaçlayan bir projede araştırmacı olarak çalışıyorum. PHREEQC modellerinden sentetik veri üretiyor, laboratuvar deney düzeneğinin kurulup sökülmesine yardımcı oluyorum.
+
+  - title:
+      en: Petroleum Engineering Design I & II
+      tr: Petrol Mühendisliği Tasarımı I & II
+    date: 09/2025 – 06/2026
+    org: { en: "METU · Ankara, Türkiye", tr: "ODTÜ · Ankara, Türkiye" }
+    paragraphs:
+      - en: Two-semester project to plan a waterflood for an oil field with a team of six people.
+        tr: Altı kişilik bir ekiple bir petrol sahası için su enjeksiyonu planlanan iki dönemlik proje.
+      - en: "<strong>Design I · Well Location Selection:</strong> I interpreted the well logs and drill stem tests in KAPPA Saphir for porosity, water saturation and permeability, mapped them in Surfer, and ranked injector locations with a grid analysis to pick the first well."
+        tr: "<strong>Tasarım I · Kuyu Yeri Seçimi:</strong> Kuyu loglarını ve DST testlerini KAPPA Saphir'de gözeneklilik, su doygunluğu ve geçirgenlik için yorumladım, Surfer'da haritaladım ve ilk kuyuyu seçmek için enjeksiyon kuyusu konumlarını bir grid analiziyle sıraladım."
+      - en: "<strong>Design II · Reservoir Simulation:</strong> I built a five-layer model in KAPPA Rubis and history-matched seven years of production from five wells, matching the oil in place within 0.6% and confirming edge water drive."
+        tr: "<strong>Tasarım II · Rezervuar Simülasyonu:</strong> KAPPA Rubis'te beş katmanlı bir model kurdum ve beş kuyunun yedi yıllık üretimiyle tarihsel çakıştırma yaptım; yerindeki petrolü %0,6 farkla eşleştirdim ve kenar suyu itimini doğruladım."
+
+# Course and certificate names stay as issued.
+certifications:
+  - title: CS50’s Introduction to Programming with Python
+    date: { en: Present, tr: Devam ediyor }
+    org: HarvardX
+  - title: Mesleğe İlk Adım Programı
+    certificate: https://drive.google.com/file/d/1jdSUSnojB73ZPeBwt64h7AP7nDLETJt6/view
+    date: 07/2026
+    org: { en: TMMOB Chamber of Petroleum Engineers, tr: TMMOB Petrol Mühendisleri Odası }
+  - title: Introduction to CasingSeat™, StressCheck™, WellPlan™
+    certificate: https://drive.google.com/file/d/1WZLB1Ab_opV2e9xSLHm9K9bL-LURz8MV/view
+    date: 04/2026
+    org: Halliburton
+  - title: Reservoir Modelling Workflows
+    date: 04/2026
+    org: Dr. Arman Darvish Sarvestani
+  - title: Level 1 Programme
+    certificate: https://drive.google.com/file/d/1RHYqQuAKI8ZHkMc__ImWxMlXOaKBjpG3/view
+    date: 05/2025
+    org: International Well Control Forum (IWCF)
+  - title: Advanced Stimulation Practices Seminar
+    date: 04/2024
+    org: Production Solutions
+
+skills:
+  - name: { en: Software, tr: Yazılım }
+    items:
+      - en: Microsoft Office, Python, Simulation software
+        tr: Microsoft Office, Python, simülasyon yazılımları
+  - name: { en: Reservoir Engineering, tr: Rezervuar Mühendisliği }
+    items:
+      - en: Well testing, reservoir simulation, history matching
+        tr: Kuyu testi, rezervuar simülasyonu, tarihsel çakıştırma
+  - name: { en: Languages, tr: Diller }
+    items:
+      - { en: Turkish (native), tr: Türkçe (ana dil) }
+      - { en: "English (YDS: 93.75)", tr: "İngilizce (YDS: 93,75)" }
+
+hobbies:
+  - name: { en: Coffee Brewing, tr: Kahve Demleme }
+    items:
+      - en: Manual brewers and home espresso machines
+        tr: Manuel demleme ekipmanları ve ev tipi espresso makineleri
+  - name: { en: Hiking & Camping, tr: Doğa Yürüyüşü ve Kamp }
+    link:
+      url: https://www.wikiloc.com/wikiloc/user.do?id=20907307
+      text: Wikiloc
+      title: { en: My trails on Wikiloc, tr: Wikiloc'taki rotalarım }
+      icon: trail
+    items:
+      - en: Single-backpack, overnight and multi-day trekking
+        tr: Tek sırt çantasıyla bir gecelik ve çok günlük yürüyüşler
+  - name: { en: Gaming, tr: Oyun }
+    items:
+      - en: Challenge-heavy games focusing on progression
+        tr: İlerleme odaklı, zorlayıcı oyunlar
