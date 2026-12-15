@@ -24,7 +24,7 @@ role:
 
 summary:
   en: Petroleum engineer focused on reservoir engineering. Researching underground hydrogen storage with geochemical modeling and machine learning at METU, with field internships at TPAO and TP-OTC. Open to reservoir engineering roles.
-  tr: Rezervuar mühendisliğine odaklanan petrol mühendisi. ODTÜ'de jeokimyasal modelleme ve makine öğrenmesiyle yeraltı hidrojen depolama üzerine araştırma yapıyor; TPAO ve TP-OTC'de saha stajları yaptı. Rezervuar mühendisliği pozisyonlarına açık.
+  tr: Rezervuar mühendisliğine odaklanmış bir petrol mühendisiyim. ODTÜ'de jeokimyasal modelleme ve makine öğrenmesiyle yeraltı hidrojen depolama üzerine araştırma yapıyorum. TPAO ve TP-OTC'de saha stajı yaptım. Rezervuar mühendisliği alanındaki pozisyonlara açığım.
 
 # Search engines and link previews
 description:
@@ -47,7 +47,7 @@ education:
     org: { en: "METU · Ankara, Türkiye", tr: "ODTÜ · Ankara, Türkiye" }
     text:
       en: "Thesis on underground hydrogen storage: building a 1D PHREEQC model of hydrogen–brine–mineral reactions and training a physics-informed neural network on its results for fast screening of storage scenarios."
-      tr: "Yeraltı hidrojen depolama üzerine tez: hidrojen–tuzlu su–mineral reaksiyonlarının 1B PHREEQC modelini kurmak ve depolama senaryolarını hızlıca taramak için bu modelin sonuçlarıyla fizik bilgili bir sinir ağı eğitmek."
+      tr: "Tez konusu yeraltı hidrojen depolama. Hidrojen, tuzlu su ve mineraller arasındaki reaksiyonlar için 1B bir PHREEQC modeli kuruyor, depolama senaryolarını hızlıca değerlendirmek için bu modelin sonuçlarıyla fizik tabanlı bir sinir ağı (PINN) eğitiyorum."
 
   - title:
       en: B.Sc. in Petroleum and Natural Gas Engineering
@@ -56,7 +56,7 @@ education:
     org: { en: "METU · Ankara, Türkiye", tr: "ODTÜ · Ankara, Türkiye" }
     text:
       en: Coursework in drilling, production, reservoir and natural gas engineering, well logging, petroleum geology and economics, with two summer internships and a final design project.
-      tr: Sondaj, üretim, rezervuar ve doğal gaz mühendisliği, kuyu logları, petrol jeolojisi ve ekonomisi dersleri; iki yaz stajı ve bir bitirme tasarım projesi.
+      tr: Sondaj, üretim, rezervuar ve doğal gaz mühendisliği, kuyu logu, petrol jeolojisi ve petrol ekonomisi derslerini aldım; iki yaz stajı ve bir bitirme projesi tamamladım.
 
 experience:
   - title:
@@ -81,11 +81,11 @@ experience:
       - en: Worked with the process and reservoir teams on routine well checks and maintenance in the Hamitabat, Osmancık and Vakıflar fields.
         tr: Hamitabat, Osmancık ve Vakıflar sahalarında proses ve rezervuar ekipleriyle rutin kuyu kontrolleri ve bakımlarında çalıştım.
       - en: Took pressure and tank level readings in the field to verify SCADA data.
-        tr: SCADA verilerini doğrulamak için sahada basınç ve tank seviyesi okumaları yaptım.
+        tr: SCADA verilerini doğrulamak için sahada basınç ve tank seviyesi ölçtüm.
       - en: Joined TPIC's workover and perforation operations, and observed echometer fluid level surveys, cleanup flows and tubing tests.
-        tr: TPIC'in workover ve perforasyon operasyonlarına katıldım; ekometre ile sıvı seviyesi ölçümlerini, temizleme akışlarını ve tubing testlerini gözlemledim.
+        tr: TPIC'in kuyu onarım (workover) ve perforasyon operasyonlarına katıldım; ekometre ile sıvı seviyesi ölçümlerini, temizleme akışlarını ve tubing testlerini gözlemledim.
       - en: Helped collect formation water, glycol, gas and oil samples.
-        tr: Formasyon suyu, glikol, gaz ve petrol numunelerinin toplanmasına yardımcı oldum.
+        tr: Formasyon suyu, glikol, gaz ve petrol numunesi alımına yardım ettim.
 
 research:
   - title:
@@ -95,7 +95,7 @@ research:
     org: { en: "METU · Ankara, Türkiye", tr: "ODTÜ · Ankara, Türkiye" }
     text:
       en: I work as a researcher in the METU Department of Petroleum and Natural Gas Engineering on a project that uses artificial neural networks to discover the geochemical reactions that take place in the reservoir during underground hydrogen storage. I generate synthetic data from PHREEQC models and help assemble and disassemble the laboratory experiment setup.
-      tr: ODTÜ Petrol ve Doğal Gaz Mühendisliği Bölümü'nde, yeraltı hidrojen depolama sırasında rezervuarda gerçekleşen jeokimyasal reaksiyonları yapay sinir ağlarıyla ortaya çıkarmayı amaçlayan bir projede araştırmacı olarak çalışıyorum. PHREEQC modellerinden sentetik veri üretiyor, laboratuvar deney düzeneğinin kurulup sökülmesine yardımcı oluyorum.
+      tr: ODTÜ Petrol ve Doğal Gaz Mühendisliği Bölümü'nde, yeraltı hidrojen depolamada rezervuarda meydana gelen jeokimyasal reaksiyonları yapay sinir ağlarıyla belirlemeyi amaçlayan bir projede araştırmacıyım. PHREEQC modelleriyle sentetik veri üretiyor, laboratuvar deney düzeneğinin kurulumuna ve sökümüne yardım ediyorum.
 
   - title:
       en: Petroleum Engineering Design I & II
@@ -104,11 +104,11 @@ research:
     org: { en: "METU · Ankara, Türkiye", tr: "ODTÜ · Ankara, Türkiye" }
     paragraphs:
       - en: Two-semester project to plan a waterflood for an oil field with a team of six people.
-        tr: Altı kişilik bir ekiple bir petrol sahası için su enjeksiyonu planlanan iki dönemlik proje.
+        tr: Altı kişilik bir ekiple bir petrol sahası için su enjeksiyonu planladığımız iki dönemlik proje.
       - en: "<strong>Design I · Well Location Selection:</strong> I interpreted the well logs and drill stem tests in KAPPA Saphir for porosity, water saturation and permeability, mapped them in Surfer, and ranked injector locations with a grid analysis to pick the first well."
-        tr: "<strong>Tasarım I · Kuyu Yeri Seçimi:</strong> Kuyu loglarını ve DST testlerini KAPPA Saphir'de gözeneklilik, su doygunluğu ve geçirgenlik için yorumladım, Surfer'da haritaladım ve ilk kuyuyu seçmek için enjeksiyon kuyusu konumlarını bir grid analiziyle sıraladım."
+        tr: "<strong>Tasarım I · Kuyu Yeri Seçimi:</strong> Kuyu loglarını ve DST testlerini KAPPA Saphir'de yorumlayarak gözeneklilik, su doygunluğu ve geçirgenliği belirledim, Surfer'da haritalandırdım ve ilk kuyu için enjeksiyon konumlarını grid analiziyle sıraladım."
       - en: "<strong>Design II · Reservoir Simulation:</strong> I built a five-layer model in KAPPA Rubis and history-matched seven years of production from five wells, matching the oil in place within 0.6% and confirming edge water drive."
-        tr: "<strong>Tasarım II · Rezervuar Simülasyonu:</strong> KAPPA Rubis'te beş katmanlı bir model kurdum ve beş kuyunun yedi yıllık üretimiyle tarihsel çakıştırma yaptım; yerindeki petrolü %0,6 farkla eşleştirdim ve kenar suyu itimini doğruladım."
+        tr: "<strong>Tasarım II · Rezervuar Simülasyonu:</strong> KAPPA Rubis'te beş katmanlı bir model kurarak beş kuyunun yedi yıllık üretimiyle tarihsel çakıştırma yaptım. Yerinde petrol miktarını %0,6 sapmayla eşleştirdim ve kenar suyu itimini doğruladım."
 
 # Course and certificate names stay as issued.
 certifications:
@@ -161,8 +161,8 @@ hobbies:
       icon: trail
     items:
       - en: Single-backpack, overnight and multi-day trekking
-        tr: Tek sırt çantasıyla bir gecelik ve çok günlük yürüyüşler
-  - name: { en: Gaming, tr: Oyun }
+        tr: Tek sırt çantasıyla konaklamalı ve çok günlü yürüyüşler
+  - name: { en: Gaming, tr: Video Oyunları }
     items:
       - en: Challenge-heavy games focusing on progression
-        tr: İlerleme odaklı, zorlayıcı oyunlar
+        tr: Zorlu ve ilerleme odaklı oyunlar
