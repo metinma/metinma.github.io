@@ -3,8 +3,8 @@
    One stylesheet for every page. Plain CSS, no build step.
 
    Design: minimal. Cool neutral backgrounds, gray text, square corners.
-   Pastel orange is the only color and is used sparingly, as a highlight:
-   link underlines, the active menu item, hover and focus states.
+   Pastel blue is the only color and is used sparingly, as a highlight:
+   link underlines, hover and focus states, text selection.
    Light and dark values follow the visitor's system setting.
    ========================================================================== */
 
@@ -17,9 +17,9 @@
   --ink:         #1c2027;   /* main text */
   --muted:       #586170;   /* secondary text */
   --line:        #dce0e6;   /* borders, rules */
-  --accent:      #e48f55;   /* pastel orange: underlines, markers */
-  --accent-ink:  #a4511a;   /* orange dark enough for text on --bg */
-  --accent-soft: #fbe6d6;   /* orange tint: active/hover backgrounds */
+  --accent:      #7aa9dc;   /* pastel blue: underlines, markers */
+  --accent-ink:  #2d6aa3;   /* blue dark enough for text on --bg (5.2:1) */
+  --accent-soft: #dce9f7;   /* blue tint: selection backgrounds */
 
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
@@ -37,9 +37,9 @@
     --ink:         #e3e6eb;
     --muted:       #9aa2ae;
     --line:        #2c313a;
-    --accent:      #f2b28a;
-    --accent-ink:  #f2b28a;
-    --accent-soft: #3a2c25;
+    --accent:      #9cc3ea;
+    --accent-ink:  #9cc3ea;
+    --accent-soft: #22303f;
   }
 }
 
