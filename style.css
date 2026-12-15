@@ -243,6 +243,11 @@ main { flex: 1; padding-block: 0 4rem; }
 
 .entry p:not(.org) { margin-top: 0.5rem; }
 
+/* Bulleted descriptions (internships) */
+.entry .bullets { margin: 0.5rem 0 0; padding-left: 1.1rem; list-style: disc; }
+.entry .bullets li + li { margin-top: 0.3rem; }
+.entry .bullets li::marker { color: var(--accent); }
+
 /* Compact entries (certifications): title, issuer, date only */
 .entries-compact .entry + .entry { margin-top: 1rem; }
 .entries-compact .entry h3 { font-size: 1rem; font-weight: 500; }
@@ -366,5 +371,7 @@ main { flex: 1; padding-block: 0 4rem; }
   .entry-head { gap: 0 0.8rem; }
   .entry .org { margin-top: 0; }
   .entry p:not(.org) { margin-top: 0.15rem; }
+  .entry .bullets { margin-top: 0.15rem; padding-left: 1rem; }
+  .entry .bullets li + li { margin-top: 0.05rem; }
   .skills > div + div { margin-top: 0.5rem; }
 }
