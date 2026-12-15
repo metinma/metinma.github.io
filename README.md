@@ -1,6 +1,6 @@
 # metinma.github.io
 
-Personal website at https://mehmetalimetin.com: CV and blog. Plain HTML and CSS,
+Personal website at https://mehmetalimetin.com: CV. Plain HTML and CSS,
 no build step, served by GitHub Pages. The `CNAME` file holds the custom domain;
 keep it in place.
 
@@ -8,10 +8,6 @@ keep it in place.
 index.html             About page, laid out as a CV (home page)
 cv.pdf                 one-page PDF of the About page (generated from index.html)
 404.html               shown by GitHub Pages for any missing page
-blog/index.html        list of posts
-blog/*.html            one file per post
-blog/feed.xml          RSS feed
-blog/_template.html    starting point for a new post (not published)
 robots.txt             lets search engines crawl everything, points to the sitemap
 sitemap.xml            list of public pages for search engines
 style.css              all styling, incl. light/dark palette
@@ -21,7 +17,7 @@ assets/icon.svg        favicon
 ## PDF version of the CV
 
 `cv.pdf` is printed from `index.html` using the page's print styles, which hide
-the menu, download link and footer and lay the CV out on one A4 page.
+the header, download link and footer and lay the CV out on one A4 page.
 Whenever the About page changes, regenerate it from the repository root:
 
 ```bash
@@ -32,13 +28,12 @@ Then check it is still exactly one page (`pdfinfo cv.pdf`). If it spills onto a
 second page, tighten the spacing in the `@media print` block of `style.css`;
 keep body text at 9 pt or larger.
 
-## Writing a new post
+## Blog
 
-1. Copy `blog/_template.html` to `blog/your-post-name.html`.
-2. Fill in the title, summary, date, page URL and content.
-3. Add a new `<li>` at the top of the list in `blog/index.html`.
-4. Add a new `<item>` at the top of `blog/feed.xml`.
-5. Add a new `<url>` for the post to `sitemap.xml`.
+The blog was taken off the site in December 2026. It is kept, with its posts,
+feed and styles, on the `blog` branch. To bring it back, restore `blog/`, the
+Blog menu link and feed link in `index.html` and `404.html`, the blog styles
+in `style.css` and the blog URLs in `sitemap.xml` from that branch.
 
 ## Colors
 

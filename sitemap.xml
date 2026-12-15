@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- List every public page. When you publish a post, add a <url> for it. -->
+<!-- List every public page. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mehmetalimetin.com/</loc></url>
   <url><loc>https://mehmetalimetin.com/cv.pdf</loc></url>
-  <url><loc>https://mehmetalimetin.com/blog/</loc></url>
-  <url><loc>https://mehmetalimetin.com/blog/first-blog.html</loc><lastmod>2026-10-15</lastmod></url>
 </urlset>
