@@ -197,6 +197,7 @@ main { flex: 1; padding-block: 0 4rem; }
 .icon-link-inline { vertical-align: -0.2em; margin-left: 0.3em; }
 .icon-link-inline .icon { width: 1.1em; height: 1.1em; }
 .icon-link-inline .link-text { font-weight: 400; }
+.nowrap { white-space: nowrap; }   /* keeps an inline icon on the line of the word before it */
 .icon-link .link-text {
   position: absolute;
   width: 1px; height: 1px;
@@ -351,7 +352,7 @@ main { flex: 1; padding-block: 0 4rem; }
 
 /* ---------- Print (About page as PDF): one A4 page, two columns ---------- */
 
-@page { size: A4; margin: 10mm 12mm; }
+@page { size: A4; margin: 8mm 12mm; }
 
 @media print {
   :root {
@@ -359,7 +360,7 @@ main { flex: 1; padding-block: 0 4rem; }
     --line: #c4c4c4; --accent: #000; --accent-ink: #000; --accent-soft: #fff;
   }
   html { font-size: 9.2pt; }
-  body { font-size: 1rem; line-height: 1.36; min-height: 0; display: block; }
+  body { font-size: 1rem; line-height: 1.33; min-height: 0; display: block; }
   .site-header, .site-footer, .skip-link, .no-print { display: none; }
   .avatar { width: 21mm; border-color: var(--line); }
   .wrap, .page-cv .wrap { max-width: none; padding: 0; }
@@ -377,11 +378,11 @@ main { flex: 1; padding-block: 0 4rem; }
 
   .cv-body { grid-template-columns: 32% minmax(0, 1fr); gap: 0 1.4rem; }
 
-  .cv-section { margin-top: 0.9rem; }
+  .cv-section { margin-top: 0.75rem; }
   .cv-section > h2 { margin-bottom: 0.55rem; font-size: 0.8rem; color: #000; break-after: avoid; }
   .entry { break-inside: avoid; }
-  .entry + .entry { margin-top: 0.75rem; }
-  .entries-compact .entry + .entry { margin-top: 0.45rem; }
+  .entry + .entry { margin-top: 0.6rem; }
+  .entries-compact .entry + .entry { margin-top: 0.35rem; }
   .entry h3 { font-size: 1.05rem; }
   .entry-head { gap: 0 0.8rem; }
   .entry .org { margin-top: 0; }
