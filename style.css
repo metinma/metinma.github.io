@@ -3,8 +3,8 @@
    One stylesheet for every page. Plain CSS, no build step.
 
    Design: minimal. Cool neutral backgrounds, gray text, square corners.
-   Pastel orange is the only color and is used sparingly, as a highlight:
-   link underlines, the active menu item, hover and focus states.
+   Pastel blue is the only color and is used sparingly, as a highlight:
+   link underlines, hover and focus states, text selection.
    Light and dark values follow the visitor's system setting.
    ========================================================================== */
 
@@ -17,15 +17,15 @@
   --ink:         #1c2027;   /* main text */
   --muted:       #586170;   /* secondary text */
   --line:        #dce0e6;   /* borders, rules */
-  --accent:      #e48f55;   /* pastel orange: underlines, markers */
-  --accent-ink:  #a4511a;   /* orange dark enough for text on --bg */
-  --accent-soft: #fbe6d6;   /* orange tint: active/hover backgrounds */
+  --accent:      #7aa9dc;   /* pastel blue: underlines, markers */
+  --accent-ink:  #2d6aa3;   /* blue dark enough for text on --bg (5.2:1) */
+  --accent-soft: #dce9f7;   /* blue tint: selection backgrounds */
 
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  --measure: 44rem;         /* reading width (blog) */
+  --measure: 44rem;         /* reading width (404 page) */
   --measure-wide: 72rem;    /* About page on wide screens */
 }
 
@@ -37,9 +37,9 @@
     --ink:         #e3e6eb;
     --muted:       #9aa2ae;
     --line:        #2c313a;
-    --accent:      #f2b28a;
-    --accent-ink:  #f2b28a;
-    --accent-soft: #3a2c25;
+    --accent:      #9cc3ea;
+    --accent-ink:  #9cc3ea;
+    --accent-soft: #22303f;
   }
 }
 
@@ -109,12 +109,11 @@ a:hover { color: var(--accent-ink); text-decoration-color: currentColor; }
 
 main { flex: 1; padding-block: 0 4rem; }
 
-/* Header and footer keep the same width on every page, so the menu
-   doesn't move when switching between About and Blog. */
+/* Header and footer keep the same width on every page. */
 .site-header .wrap,
 .site-footer .wrap { max-width: var(--measure-wide); }
 
-/* ---------- Site header / nav ---------- */
+/* ---------- Site header ---------- */
 
 .site-header { border-bottom: 1px solid var(--line); }
 
@@ -132,29 +131,6 @@ main { flex: 1; padding-block: 0 4rem; }
   text-decoration: none;
 }
 .brand:hover { color: var(--ink); }
-
-.site-nav ul {
-  display: flex;
-  gap: 0.25rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.site-nav a {
-  display: block;
-  padding: 0.35rem 0.85rem;
-  color: var(--muted);
-  font-size: 0.95rem;
-  text-decoration: none;
-  border: 1px solid transparent;
-}
-.site-nav a:hover { color: var(--ink); border-color: var(--line); }
-.site-nav a[aria-current="page"] {
-  color: var(--ink);
-  background: var(--accent-soft);
-  border-color: var(--accent-soft);
-}
 
 /* ---------- Footer ---------- */
 
@@ -337,101 +313,6 @@ main { flex: 1; padding-block: 0 4rem; }
   .cv-side .skills dd { font-size: 0.95rem; }
 }
 
-/* ---------- Blog: index ---------- */
-
-.page-intro { padding-top: 3rem; }
-.page-intro h1 {
-  font-size: clamp(1.75rem, 4.5vw, 2.25rem);
-  font-weight: 650;
-  letter-spacing: -0.02em;
-}
-.page-intro p { margin-top: 0.5rem; color: var(--muted); }
-.page-intro .feed-link { margin-top: 0.25rem; font-size: 0.9rem; }
-
-.post-list {
-  list-style: none;
-  margin: 2.5rem 0 0;
-  padding: 0;
-  border-top: 1px solid var(--line);
-}
-
-.post-card {
-  display: block;
-  padding: 1.25rem 0;
-  border-bottom: 1px solid var(--line);
-  text-decoration: none;
-}
-.post-card:hover { color: inherit; }
-.post-card h2 {
-  display: inline;
-  font-size: 1.15rem;
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-decoration-thickness: 1.5px;
-  text-underline-offset: 0.2em;
-  transition: text-decoration-color 0.15s ease;
-}
-.post-card:hover h2 { text-decoration-color: var(--accent); }
-.post-card time { display: block; margin-top: 0.2rem; color: var(--muted); font-size: 0.875rem; }
-.post-card p { margin-top: 0.5rem; color: var(--muted); }
-
-/* ---------- Blog: post ---------- */
-
-.post-header { padding-top: 3rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
-.post-header h1 {
-  font-size: clamp(1.75rem, 5vw, 2.4rem);
-  font-weight: 650;
-  letter-spacing: -0.02em;
-}
-.post-header .meta { margin-top: 0.6rem; color: var(--muted); font-size: 0.95rem; }
-
-.prose {
-  padding-top: 1.75rem;
-  font-family: var(--font-serif);
-  font-size: 1.15rem;
-  line-height: 1.75;
-  overflow-wrap: break-word;
-}
-.prose > * { margin-block: 0; }
-.prose > * + * { margin-top: 1.1em; }
-.prose h2, .prose h3 { font-family: var(--font-sans); margin-top: 2em; }
-.prose h2 { font-size: 1.35rem; }
-.prose h3 { font-size: 1.1rem; }
-.prose li + li { margin-top: 0.35em; }
-.prose blockquote {
-  margin-inline: 0;
-  padding-left: 1.1em;
-  border-left: 2px solid var(--accent);
-  color: var(--muted);
-  font-style: italic;
-}
-.prose code {
-  font-family: var(--font-mono);
-  font-size: 0.85em;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  padding: 0.05em 0.3em;
-}
-.prose pre {
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  line-height: 1.55;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  padding: 1rem;
-  overflow-x: auto;
-}
-.prose pre code { background: none; border: 0; padding: 0; font-size: inherit; }
-.prose figure { margin-inline: 0; }
-.prose figcaption { margin-top: 0.4rem; color: var(--muted); font-family: var(--font-sans); font-size: 0.9rem; }
-.prose hr { border: 0; border-top: 1px solid var(--line); margin-block: 2em; }
-
-.back-link {
-  display: inline-block;
-  margin-top: 3rem;
-  font-size: 0.95rem;
-}
-
 /* ---------- 404 ---------- */
 
 .not-found { padding-top: 4rem; }
@@ -460,7 +341,6 @@ main { flex: 1; padding-block: 0 4rem; }
   .entry .meta { white-space: normal; }
   .skills > div { grid-template-columns: 1fr; gap: 0.1rem; }
   .skills dt, .skills dd { grid-column: 1; }
-  .prose { font-size: 1.08rem; }
 }
 
 /* ---------- Motion preference ---------- */
