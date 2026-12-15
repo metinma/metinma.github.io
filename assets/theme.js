@@ -17,5 +17,17 @@
     } catch (e) {}
     if (followsSystem) delete root.dataset.theme;
     else root.dataset.theme = next;
+    setBarColor();
   });
+
+  // The browser toolbar color (theme-color) follows the page, not only the system.
+  var metas = document.querySelectorAll('meta[name="theme-color"]');
+  var colors = { light: "#f3f5f8", dark: "#171a20" };
+  function setBarColor() {
+    var mode = root.dataset.theme;
+    for (var i = 0; i < metas.length; i++) {
+      metas[i].content = mode ? colors[mode] : (metas[i].media.indexOf("dark") > -1 ? colors.dark : colors.light);
+    }
+  }
+  setBarColor();
 })();

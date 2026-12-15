@@ -31,7 +31,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "_site"
 STATIC = ["style.css", "assets", "404.html", "CNAME", "robots.txt", "sitemap.xml"]
-SITE = "https://mehmetalimetin.com/"
+SITE = "https://mehmetalimetin.com/"   # replaced by `website` from cv.yml in main()
 LANGS = ["en", "tr"]
 
 # Words that belong to the page rather than to the CV.
@@ -85,6 +85,8 @@ def t(value, lang):
         if lang not in value:
             sys.exit(f"cv.yml: missing '{lang}:' in {value}")
         value = value[lang]
+    if value is None or isinstance(value, bool):
+        sys.exit(f"cv.yml: empty or yes/no value ({value!r}); put the text in quotes if it is meant literally")
     return re.sub(r"&(?!#?\w+;)", "&amp;", str(value))
 
 
@@ -297,17 +299,26 @@ def find_chrome():
 
 
 def page_count(pdf):
-    if shutil.which("pdfinfo"):
-        info = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout
-        return int(re.search(r"Pages:\s+(\d+)", info).group(1))
-    return len(re.findall(rb"/Type\s*/Page(?!s)", pdf.read_bytes()))
+    """Pages in the PDF, or None if pdfinfo (poppler) isn't installed."""
+    if not shutil.which("pdfinfo"):
+        return None
+    info = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True)
+    match = re.search(r"Pages:\s+(\d+)", info.stdout)
+    if not match:
+        sys.exit(f"pdfinfo could not read {pdf}:\n{info.stderr}")
+    return int(match.group(1))
 
 
 def print_pdf(chrome, html_file, pdf):
-    subprocess.run([chrome, "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
-                    f"--print-to-pdf={pdf}", html_file.as_uri()],
-                   check=True, capture_output=True)
+    run = subprocess.run([chrome, "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
+                          f"--print-to-pdf={pdf}", html_file.as_uri()],
+                         capture_output=True, text=True)
+    if run.returncode != 0 or not pdf.exists():
+        sys.exit(f"Chrome did not print {pdf.relative_to(OUT)}:\n{run.stderr}")
     pages = page_count(pdf)
+    if pages is None:
+        print(f"  {pdf.relative_to(OUT)}: written; install poppler (pdfinfo) to check it is one page")
+        return
     if pages != 1:
         sys.exit(f"{pdf.relative_to(OUT)} has {pages} pages; it must fit on one. "
                  "Shorten the text or tighten the @media print block in style.css.")
@@ -315,7 +326,9 @@ def print_pdf(chrome, html_file, pdf):
 
 
 def main():
+    global SITE
     cv = yaml.safe_load((ROOT / "cv.yml").read_text(encoding="utf-8"))
+    SITE = cv["website"].rstrip("/") + "/"
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()

@@ -45,7 +45,8 @@ pip install pyyaml
 python build.py            # or: python build.py --no-pdf
 ```
 
-then open `_site/index.html`. The PDFs printed on GitHub use the Inter font;
+then open `_site/index.html` (on your computer the EN link on the Turkish page
+opens the folder rather than the page; online it works). The PDFs printed on GitHub use the Inter font;
 your computer's may differ slightly.
 
 ## Language and light/dark mode
